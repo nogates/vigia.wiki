@@ -1,6 +1,3 @@
-
-## Configuration
-
 Vigia tries to be flexible enough in case that you need to run custom operations during the tests.
 
 ```ruby
