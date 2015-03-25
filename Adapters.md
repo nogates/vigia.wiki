@@ -8,7 +8,7 @@ Vigia.configure do |config|
 end
 ```
 
-Then, inside your adapter class, you can use the `setup_adater` method to define the groups and contexts that the adapter will provide:
+Then, inside your adapter class, you can use the `setup_adapter` method to define the groups and contexts that the adapter will provide:
 
 ```ruby
 
